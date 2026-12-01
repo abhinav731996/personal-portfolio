@@ -4,6 +4,9 @@ const nextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   output: 'export',
+   experimental: {
+    ppr: false, // Remove this line or set to false
+  },
 };
 
 export default nextConfig;
