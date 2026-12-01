@@ -1,0 +1,6 @@
+[build]
+  # The Next.js app lives in this subfolder, not the repo root
+  base = "abhinav-portfolio"
+  # Install dependencies, then run the production build (not the dev server)
+  command = "npm ci && npm run build"
+  publish = ".next"
