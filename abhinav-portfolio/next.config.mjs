@@ -1,11 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
   output: 'export',
-   experimental: {
-    ppr: false, // Remove this line or set to false
+  images: {
+    unoptimized: true, // Required for static export if you use next/image
   },
 };
 
